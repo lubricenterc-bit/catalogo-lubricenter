@@ -1,9 +1,9 @@
 {
-  "actualizado": "09/12/2026, 07:00 a. m.",
+  "actualizado": "09/12/2026, 01:00 p. m.",
   "productos": [
     {
       "nombre": "VOLTEX 20W50 MINERAL GALON",
-      "precio_usd_bcv": "$34.37",
+      "precio_usd_bcv": "$34.35",
       "precio_bs": 32200,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -11,7 +11,7 @@
     },
     {
       "nombre": "VOLTEX 20W50 MINERAL LITRO",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -19,7 +19,7 @@
     },
     {
       "nombre": "VOLTEX 15W40 SEMISINTETICO GALON",
-      "precio_usd_bcv": "$36.82",
+      "precio_usd_bcv": "$36.81",
       "precio_bs": 34500,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -27,7 +27,7 @@
     },
     {
       "nombre": "VOLTEX 15W40 SEMISINTETICO LITRO",
-      "precio_usd_bcv": "$11.67",
+      "precio_usd_bcv": "$11.66",
       "precio_bs": 10930,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -59,7 +59,7 @@
     },
     {
       "nombre": "MOTORCRAFT 10W30 SEMI-SINTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 10w30",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -83,7 +83,7 @@
     },
     {
       "nombre": "SHELL 4T 20W50 ",
-      "precio_usd_bcv": "$17.8",
+      "precio_usd_bcv": "$17.79",
       "precio_bs": 16680,
       "categoria": "Aceite 4T",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -99,7 +99,7 @@
     },
     {
       "nombre": "AEROSOL CHAMPION",
-      "precio_usd_bcv": "$6.14",
+      "precio_usd_bcv": "$6.13",
       "precio_bs": 5750,
       "categoria": "Aerosol",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -107,7 +107,7 @@
     },
     {
       "nombre": "FLUSHING RADIADOR WHIZ",
-      "precio_usd_bcv": "$6.14",
+      "precio_usd_bcv": "$6.13",
       "precio_bs": 5750,
       "categoria": "Flushing",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -155,7 +155,7 @@
     },
     {
       "nombre": "REFRIGERANTE QUALID",
-      "precio_usd_bcv": "$18.41",
+      "precio_usd_bcv": "$18.4",
       "precio_bs": 17250,
       "categoria": "Refrigerante",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -171,7 +171,7 @@
     },
     {
       "nombre": "FANFARO 20W50 MINERAL",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "General",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -179,7 +179,7 @@
     },
     {
       "nombre": "GALON 20W50 SEMISINTETICO FANFARO",
-      "precio_usd_bcv": "$49.09",
+      "precio_usd_bcv": "$49.07",
       "precio_bs": 46000,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -187,7 +187,7 @@
     },
     {
       "nombre": "SHELL HELIX 10W40 SEMISINTETICO HX7",
-      "precio_usd_bcv": "$20.87",
+      "precio_usd_bcv": "$20.86",
       "precio_bs": 19550,
       "categoria": "General",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -195,7 +195,7 @@
     },
     {
       "nombre": "SHELL HELIX 20w50 MINERAL",
-      "precio_usd_bcv": "$19.64",
+      "precio_usd_bcv": "$19.63",
       "precio_bs": 18400,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -203,7 +203,7 @@
     },
     {
       "nombre": "INCA 25W60 MINERAL",
-      "precio_usd_bcv": "$11.67",
+      "precio_usd_bcv": "$11.66",
       "precio_bs": 10930,
       "categoria": "Aceite 25w60",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -211,7 +211,7 @@
     },
     {
       "nombre": "INCA 15W40 MINERAL",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -243,7 +243,7 @@
     },
     {
       "nombre": "LUBRIKON SAE 50 GRANEL",
-      "precio_usd_bcv": "$6.14",
+      "precio_usd_bcv": "$6.13",
       "precio_bs": 5750,
       "categoria": "General",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -267,7 +267,7 @@
     },
     {
       "nombre": "MOTUL 4100 15w40 SEMISINTETICO",
-      "precio_usd_bcv": "$18.41",
+      "precio_usd_bcv": "$18.4",
       "precio_bs": 17250,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -291,7 +291,7 @@
     },
     {
       "nombre": "REFRIGERANTE SERVILUB",
-      "precio_usd_bcv": "$14.73",
+      "precio_usd_bcv": "$14.72",
       "precio_bs": 13800,
       "categoria": "Refrigerante",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -299,7 +299,7 @@
     },
     {
       "nombre": "VALVOLINE DEX III",
-      "precio_usd_bcv": "$15.35",
+      "precio_usd_bcv": "$15.34",
       "precio_bs": 14380,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -315,7 +315,7 @@
     },
     {
       "nombre": "Filtro Lirax",
-      "precio_usd_bcv": "$6.14",
+      "precio_usd_bcv": "$6.13",
       "precio_bs": 5750,
       "categoria": "Filtro de Aceite",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -331,7 +331,7 @@
     },
     {
       "nombre": "SKY EVOLUB 20W-50 SEMISINTETICO ",
-      "precio_usd_bcv": "$14.73",
+      "precio_usd_bcv": "$14.72",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -339,7 +339,7 @@
     },
     {
       "nombre": "SKY EVOLUB 15W-40 SEMISINTETICO",
-      "precio_usd_bcv": "$14.73",
+      "precio_usd_bcv": "$14.72",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -355,7 +355,7 @@
     },
     {
       "nombre": "MOBIL DELVAC 15W40 SEMISINTETICO DIESEL/GASOLINA",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -363,7 +363,7 @@
     },
     {
       "nombre": "INCA 5w30 FULL SINTETICO",
-      "precio_usd_bcv": "$19.64",
+      "precio_usd_bcv": "$19.63",
       "precio_bs": 18400,
       "categoria": "Aceite 5w30",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -371,7 +371,7 @@
     },
     {
       "nombre": "INCA DEX III",
-      "precio_usd_bcv": "$11.67",
+      "precio_usd_bcv": "$11.66",
       "precio_bs": 10930,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -379,7 +379,7 @@
     },
     {
       "nombre": "DR CARE 20W50 MINERAL",
-      "precio_usd_bcv": "$24.55",
+      "precio_usd_bcv": "$24.54",
       "precio_bs": 23000,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -395,7 +395,7 @@
     },
     {
       "nombre": "INCA 20w50 MINERAL",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -403,7 +403,7 @@
     },
     {
       "nombre": "INCA 20w50 SEMI-SINTETICO ",
-      "precio_usd_bcv": "$14.73",
+      "precio_usd_bcv": "$14.72",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -411,7 +411,7 @@
     },
     {
       "nombre": "INCA 15w40 SEMI-SINTETICO",
-      "precio_usd_bcv": "$14.73",
+      "precio_usd_bcv": "$14.72",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -419,7 +419,7 @@
     },
     {
       "nombre": "VALVOLINE 5w20 FULL SINTETICO",
-      "precio_usd_bcv": "$19.64",
+      "precio_usd_bcv": "$19.63",
       "precio_bs": 18400,
       "categoria": "Aceite 5w20",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -443,7 +443,7 @@
     },
     {
       "nombre": "VALVOLINE VALVODIESEL 15W/40 MINERAL",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -451,7 +451,7 @@
     },
     {
       "nombre": "CHRONUS 20W50 MINERAL",
-      "precio_usd_bcv": "$11.67",
+      "precio_usd_bcv": "$11.66",
       "precio_bs": 10930,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -459,7 +459,7 @@
     },
     {
       "nombre": "GULF 20W50 MINERAL",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -475,7 +475,7 @@
     },
     {
       "nombre": "VALVOLINE 20W50 MINERAL",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -515,7 +515,7 @@
     },
     {
       "nombre": "BRAVA DEX III",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "Hidraulico",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -523,7 +523,7 @@
     },
     {
       "nombre": "BRAVA 20W50 SEMISINTETICO",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -539,7 +539,7 @@
     },
     {
       "nombre": "CHRONUS 15W40 SEMI SINTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -547,7 +547,7 @@
     },
     {
       "nombre": "CHRONUS 20W50 SEMI SYNTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -555,7 +555,7 @@
     },
     {
       "nombre": "BRAVA 10W-30 SEMISINTETICO",
-      "precio_usd_bcv": "$9.82",
+      "precio_usd_bcv": "$9.81",
       "precio_bs": 9200,
       "categoria": "Aceite 10w30",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -563,7 +563,7 @@
     },
     {
       "nombre": "BRAVA 15W40 SEMISINTETICO",
-      "precio_usd_bcv": "$10.44",
+      "precio_usd_bcv": "$10.43",
       "precio_bs": 9780,
       "categoria": "Aceite 15w40",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -579,7 +579,7 @@
     },
     {
       "nombre": "LIRAX 20W50 MINERAL GRANEL",
-      "precio_usd_bcv": "$6.14",
+      "precio_usd_bcv": "$6.13",
       "precio_bs": 5750,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -587,7 +587,7 @@
     },
     {
       "nombre": "VALVOLINE 20W50 SEMISINTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -595,7 +595,7 @@
     },
     {
       "nombre": "VALVOLINE 10W-30 SEMISINTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 10w30",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -603,7 +603,7 @@
     },
     {
       "nombre": "VALVOLINE 15W40 SEMI SINTETICO",
-      "precio_usd_bcv": "$14.12",
+      "precio_usd_bcv": "$14.11",
       "precio_bs": 13230,
       "categoria": "Aceite 15w40",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
