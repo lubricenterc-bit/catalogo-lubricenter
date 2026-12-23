@@ -108,6 +108,15 @@
         let inventario = [];
         let carrito = [];
 
+        function escapeHTML(v) {
+            return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        }
+
+        function leerCantidad(input) {
+            const val = parseInt(input.value, 10);
+            return Number.isInteger(val) && val >= 1 ? val : 1;
+        }
+
         async function cargarInventario() {
             try {
                 const ts = new Date().getTime();
@@ -125,27 +134,27 @@
                 
                 return `
                 <div class="glass-card rounded-3xl p-3 flex flex-col h-full bg-[#111] border border-white/5 relative">
-                    <button onclick="abrirModal('${p.nombre}')" class="absolute top-2 right-2 bg-white/5 p-1.5 rounded-full z-10 text-gray-500 hover:text-white">
+                    <button data-action="modal" data-nombre="${escapeHTML(p.nombre)}" class="absolute top-2 right-2 bg-white/5 p-1.5 rounded-full z-10 text-gray-500 hover:text-white">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                     </button>
 
                     <div class="h-32 bg-black/40 rounded-2xl overflow-hidden mb-3">
-                        <img src="${p.imagen}" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=400&auto=format&fit=crop'">
+                        <img src="${escapeHTML(p.imagen)}" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=400&auto=format&fit=crop'">
                     </div>
 
                     <div class="flex-grow">
-                        <h3 class="text-[11px] font-bold text-gray-300 leading-tight mb-2 line-clamp-2 uppercase">${p.nombre}</h3>
+                        <h3 class="text-[11px] font-bold text-gray-300 leading-tight mb-2 line-clamp-2 uppercase">${escapeHTML(p.nombre)}</h3>
                         <p class="text-lg font-black text-[#FF5D15] mb-3">$${precioUSD.toFixed(2)}</p>
                     </div>
 
                     <div class="mt-auto space-y-3">
                         <div class="flex items-center justify-between bg-black/40 rounded-xl p-1 border border-white/5">
-                            <button onclick="cambiarQty('qty-${index}', -1)" class="qty-btn text-white font-bold">-</button>
+                            <button data-action="qty" data-target="qty-${index}" data-delta="-1" class="qty-btn text-white font-bold">-</button>
                             <input type="number" id="qty-${index}" value="1" min="1" class="bg-transparent w-8 text-center text-xs font-black focus:outline-none">
-                            <button onclick="cambiarQty('qty-${index}', 1)" class="qty-btn text-white font-bold">+</button>
+                            <button data-action="qty" data-target="qty-${index}" data-delta="1" class="qty-btn text-white font-bold">+</button>
                         </div>
                         
-                        <button onclick="addRapido('${p.nombre}', 'qty-${index}')" class="w-full bg-[#FF5D15] text-white py-2.5 rounded-xl text-[10px] font-black uppercase tracking-widest shadow-lg shadow-[#FF5D15]/10 active:scale-95 transition-all">
+                        <button data-action="add" data-nombre="${escapeHTML(p.nombre)}" data-target="qty-${index}" class="w-full bg-[#FF5D15] text-white py-2.5 rounded-xl text-[10px] font-black uppercase tracking-widest shadow-lg shadow-[#FF5D15]/10 active:scale-95 transition-all">
                             Añadir
                         </button>
                     </div>
@@ -155,14 +164,13 @@
 
         function cambiarQty(id, delta) {
             const input = document.getElementById(id);
-            let val = parseInt(input.value) + delta;
-            if (val < 1) val = 1;
-            input.value = val;
+            input.value = Math.max(1, leerCantidad(input) + delta);
         }
 
         function addRapido(nombre, qtyId) {
             const p = inventario.find(i => i.nombre === nombre);
-            const cantidad = parseInt(document.getElementById(qtyId).value);
+            if (!p) return;
+            const cantidad = leerCantidad(document.getElementById(qtyId));
             const precioUSD = parseFloat(String(p.precio_usd_bcv).replace(/[^0-9.-]+/g,""));
             
             const existe = carrito.find(item => item.nombre === nombre);
@@ -194,12 +202,12 @@
             document.getElementById('cart-items').innerHTML = carrito.map(item => `
                 <div class="flex items-center justify-between bg-white/5 p-3 rounded-2xl border border-white/5">
                     <div class="pr-2">
-                        <p class="text-[10px] font-black text-white uppercase leading-none mb-1">${item.nombre}</p>
+                        <p class="text-[10px] font-black text-white uppercase leading-none mb-1">${escapeHTML(item.nombre)}</p>
                         <p class="text-[11px] text-[#FF5D15] font-black">${item.cantidad} UND x $${item.precio_usd.toFixed(2)}</p>
                     </div>
                     <div class="flex flex-col items-end">
                         <span class="text-sm font-black text-white mb-1">$${(item.cantidad * item.precio_usd).toFixed(2)}</span>
-                        <button onclick="eliminarDelCarrito('${item.nombre}')" class="text-red-500 text-[9px] font-black uppercase tracking-widest">Eliminar</button>
+                        <button data-action="eliminar" data-nombre="${escapeHTML(item.nombre)}" class="text-red-500 text-[9px] font-black uppercase tracking-widest">Eliminar</button>
                     </div>
                 </div>
             `).join('');
@@ -231,14 +239,15 @@
 
         function abrirModal(nombre) {
             const p = inventario.find(item => item.nombre === nombre);
+            if (!p) return;
             const modalContent = document.getElementById('modal-content');
             modalContent.innerHTML = `
                 <div class="p-8">
                     <div class="h-48 rounded-2xl overflow-hidden mb-6 bg-black">
-                        <img src="${p.imagen}" class="w-full h-full object-cover">
+                        <img src="${escapeHTML(p.imagen)}" class="w-full h-full object-cover">
                     </div>
-                    <h2 class="text-xl font-black uppercase mb-4">${p.nombre}</h2>
-                    <p class="text-sm text-gray-500 mb-6">${p.descripcion}</p>
+                    <h2 class="text-xl font-black uppercase mb-4">${escapeHTML(p.nombre)}</h2>
+                    <p class="text-sm text-gray-500 mb-6">${escapeHTML(p.descripcion)}</p>
                     <button onclick="document.getElementById('modal-producto').classList.add('hidden')" class="w-full bg-white/10 text-white py-3 rounded-xl font-bold uppercase text-xs">Cerrar Detalles</button>
                 </div>
             `;
@@ -262,6 +271,20 @@
                 e.target.classList.add('activo');
                 aplicarFiltros();
             });
+        });
+
+        document.getElementById('grid-productos').addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-action]');
+            if (!btn) return;
+            const { action, nombre, target, delta } = btn.dataset;
+            if (action === 'modal') abrirModal(nombre);
+            else if (action === 'qty') cambiarQty(target, parseInt(delta, 10));
+            else if (action === 'add') addRapido(nombre, target);
+        });
+
+        document.getElementById('cart-items').addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-action="eliminar"]');
+            if (btn) eliminarDelCarrito(btn.dataset.nombre);
         });
 
         cargarInventario();
