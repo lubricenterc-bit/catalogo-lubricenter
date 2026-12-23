@@ -245,12 +245,26 @@
             document.getElementById('modal-producto').classList.remove('hidden');
         }
 
+        // Quita acentos, pasa a mayúsculas y elimina espacios, guiones y barras
+        // para que "sintético" = "SINTETICO" y "20W-50" = "20w50".
+        function normalizarTexto(s) {
+            return String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[\s\-_/]+/g, '');
+        }
+
+        function coincideTipo(p, tipo) {
+            if (tipo === 'todos') return true;
+            const base = normalizarTexto(`${p.nombre} ${p.categoria}`);
+            const t = normalizarTexto(tipo);
+            if (t === 'SINTETICO') return base.includes('SINTETICO') && !base.includes('SEMI');
+            return base.includes(t);
+        }
+
         function aplicarFiltros() {
-            const texto = document.getElementById('buscador').value.toUpperCase();
+            const texto = normalizarTexto(document.getElementById('buscador').value);
             const tipo = document.querySelector('.filtro-btn.activo').dataset.tipo;
             let filtrados = inventario.filter(p => {
-                const matchTexto = (p.nombre + p.categoria).toUpperCase().includes(texto);
-                const matchTipo = tipo === 'todos' || (p.nombre + p.categoria).toUpperCase().includes(tipo.toUpperCase());
+                const matchTexto = normalizarTexto(`${p.nombre} ${p.categoria}`).includes(texto);
+                const matchTipo = coincideTipo(p, tipo);
                 return matchTexto && matchTipo;
             });
             renderizar(filtrados);
