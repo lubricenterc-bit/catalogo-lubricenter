@@ -1,9 +1,9 @@
 {
-  "actualizado": "24/12/2026, 07:00 a. m.",
+  "actualizado": "24/12/2026, 01:00 p. m.",
   "productos": [
     {
       "nombre": "VOLTEX 20W50 MINERAL GALON",
-      "precio_usd_bcv": "$33.93",
+      "precio_usd_bcv": "$33.92",
       "precio_bs": 32200,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -19,7 +19,7 @@
     },
     {
       "nombre": "VOLTEX 15W40 SEMISINTETICO GALON",
-      "precio_usd_bcv": "$36.36",
+      "precio_usd_bcv": "$36.35",
       "precio_bs": 34500,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -27,7 +27,7 @@
     },
     {
       "nombre": "VOLTEX 15W40 SEMISINTETICO LITRO",
-      "precio_usd_bcv": "$11.52",
+      "precio_usd_bcv": "$11.51",
       "precio_bs": 10930,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -67,7 +67,7 @@
     },
     {
       "nombre": "MOTORCRAFT MERCON V",
-      "precio_usd_bcv": "$16.97",
+      "precio_usd_bcv": "$16.96",
       "precio_bs": 16100,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -83,7 +83,7 @@
     },
     {
       "nombre": "SHELL 4T 20W50 ",
-      "precio_usd_bcv": "$17.58",
+      "precio_usd_bcv": "$17.57",
       "precio_bs": 16680,
       "categoria": "Aceite 4T",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -155,7 +155,7 @@
     },
     {
       "nombre": "REFRIGERANTE QUALID",
-      "precio_usd_bcv": "$18.18",
+      "precio_usd_bcv": "$18.17",
       "precio_bs": 17250,
       "categoria": "Refrigerante",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -179,7 +179,7 @@
     },
     {
       "nombre": "GALON 20W50 SEMISINTETICO FANFARO",
-      "precio_usd_bcv": "$48.47",
+      "precio_usd_bcv": "$48.46",
       "precio_bs": 46000,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -195,7 +195,7 @@
     },
     {
       "nombre": "SHELL HELIX 20w50 MINERAL",
-      "precio_usd_bcv": "$19.39",
+      "precio_usd_bcv": "$19.38",
       "precio_bs": 18400,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -203,7 +203,7 @@
     },
     {
       "nombre": "INCA 25W60 MINERAL",
-      "precio_usd_bcv": "$11.52",
+      "precio_usd_bcv": "$11.51",
       "precio_bs": 10930,
       "categoria": "Aceite 25w60",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -259,7 +259,7 @@
     },
     {
       "nombre": "MOTUL 2000 20W50 MINERAL",
-      "precio_usd_bcv": "$16.37",
+      "precio_usd_bcv": "$16.36",
       "precio_bs": 15530,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -267,7 +267,7 @@
     },
     {
       "nombre": "MOTUL 4100 15w40 SEMISINTETICO",
-      "precio_usd_bcv": "$18.18",
+      "precio_usd_bcv": "$18.17",
       "precio_bs": 17250,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -363,7 +363,7 @@
     },
     {
       "nombre": "INCA 5w30 FULL SINTETICO",
-      "precio_usd_bcv": "$19.39",
+      "precio_usd_bcv": "$19.38",
       "precio_bs": 18400,
       "categoria": "Aceite 5w30",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -371,7 +371,7 @@
     },
     {
       "nombre": "INCA DEX III",
-      "precio_usd_bcv": "$11.52",
+      "precio_usd_bcv": "$11.51",
       "precio_bs": 10930,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -379,7 +379,7 @@
     },
     {
       "nombre": "DR CARE 20W50 MINERAL",
-      "precio_usd_bcv": "$24.24",
+      "precio_usd_bcv": "$24.23",
       "precio_bs": 23000,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -419,7 +419,7 @@
     },
     {
       "nombre": "VALVOLINE 5w20 FULL SINTETICO",
-      "precio_usd_bcv": "$19.39",
+      "precio_usd_bcv": "$19.38",
       "precio_bs": 18400,
       "categoria": "Aceite 5w20",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -451,7 +451,7 @@
     },
     {
       "nombre": "CHRONUS 20W50 MINERAL",
-      "precio_usd_bcv": "$11.52",
+      "precio_usd_bcv": "$11.51",
       "precio_bs": 10930,
       "categoria": "Aceite 20w50",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -467,7 +467,7 @@
     },
     {
       "nombre": "REFRIGERANTE DR CARE ANARANJADO",
-      "precio_usd_bcv": "$16.97",
+      "precio_usd_bcv": "$16.96",
       "precio_bs": 16100,
       "categoria": "Refrigerante",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
@@ -563,7 +563,7 @@
     },
     {
       "nombre": "BRAVA 15W40 SEMISINTETICO",
-      "precio_usd_bcv": "$10.31",
+      "precio_usd_bcv": "$10.3",
       "precio_bs": 9780,
       "categoria": "Aceite 15w40",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
