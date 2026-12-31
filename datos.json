@@ -1,5 +1,5 @@
 {
-  "actualizado": "31/12/2026, 07:00 a. m.",
+  "actualizado": "31/12/2026, 01:00 p. m.",
   "productos": [
     {
       "nombre": "VOLTEX 20W50 MINERAL GALON",
@@ -67,7 +67,7 @@
     },
     {
       "nombre": "MOTORCRAFT MERCON V",
-      "precio_usd_bcv": "$16.94",
+      "precio_usd_bcv": "$16.93",
       "precio_bs": 16100,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -83,7 +83,7 @@
     },
     {
       "nombre": "SHELL 4T 20W50 ",
-      "precio_usd_bcv": "$17.55",
+      "precio_usd_bcv": "$17.54",
       "precio_bs": 16680,
       "categoria": "Aceite 4T",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -131,7 +131,7 @@
     },
     {
       "nombre": "VENOCO 20W-50 SEMISINTETICO",
-      "precio_usd_bcv": "$13.31",
+      "precio_usd_bcv": "$13.3",
       "precio_bs": 12650,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -139,7 +139,7 @@
     },
     {
       "nombre": "VENOCO 15W-40 SEMISINTETICO",
-      "precio_usd_bcv": "$13.31",
+      "precio_usd_bcv": "$13.3",
       "precio_bs": 12650,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -155,7 +155,7 @@
     },
     {
       "nombre": "REFRIGERANTE QUALID",
-      "precio_usd_bcv": "$18.15",
+      "precio_usd_bcv": "$18.14",
       "precio_bs": 17250,
       "categoria": "Refrigerante",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -179,7 +179,7 @@
     },
     {
       "nombre": "GALON 20W50 SEMISINTETICO FANFARO",
-      "precio_usd_bcv": "$48.39",
+      "precio_usd_bcv": "$48.38",
       "precio_bs": 46000,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -195,7 +195,7 @@
     },
     {
       "nombre": "SHELL HELIX 20w50 MINERAL",
-      "precio_usd_bcv": "$19.36",
+      "precio_usd_bcv": "$19.35",
       "precio_bs": 18400,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -259,7 +259,7 @@
     },
     {
       "nombre": "MOTUL 2000 20W50 MINERAL",
-      "precio_usd_bcv": "$16.34",
+      "precio_usd_bcv": "$16.33",
       "precio_bs": 15530,
       "categoria": "Aceite 20w50",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -267,7 +267,7 @@
     },
     {
       "nombre": "MOTUL 4100 15w40 SEMISINTETICO",
-      "precio_usd_bcv": "$18.15",
+      "precio_usd_bcv": "$18.14",
       "precio_bs": 17250,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -291,7 +291,7 @@
     },
     {
       "nombre": "REFRIGERANTE SERVILUB",
-      "precio_usd_bcv": "$14.52",
+      "precio_usd_bcv": "$14.51",
       "precio_bs": 13800,
       "categoria": "Refrigerante",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -299,7 +299,7 @@
     },
     {
       "nombre": "VALVOLINE DEX III",
-      "precio_usd_bcv": "$15.13",
+      "precio_usd_bcv": "$15.12",
       "precio_bs": 14380,
       "categoria": "Hidraulico",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -331,7 +331,7 @@
     },
     {
       "nombre": "SKY EVOLUB 20W-50 SEMISINTETICO ",
-      "precio_usd_bcv": "$14.52",
+      "precio_usd_bcv": "$14.51",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -339,7 +339,7 @@
     },
     {
       "nombre": "SKY EVOLUB 15W-40 SEMISINTETICO",
-      "precio_usd_bcv": "$14.52",
+      "precio_usd_bcv": "$14.51",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -363,7 +363,7 @@
     },
     {
       "nombre": "INCA 5w30 FULL SINTETICO",
-      "precio_usd_bcv": "$19.36",
+      "precio_usd_bcv": "$19.35",
       "precio_bs": 18400,
       "categoria": "Aceite 5w30",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -403,7 +403,7 @@
     },
     {
       "nombre": "INCA 20w50 SEMI-SINTETICO ",
-      "precio_usd_bcv": "$14.52",
+      "precio_usd_bcv": "$14.51",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -411,7 +411,7 @@
     },
     {
       "nombre": "INCA 15w40 SEMI-SINTETICO",
-      "precio_usd_bcv": "$14.52",
+      "precio_usd_bcv": "$14.51",
       "precio_bs": 13800,
       "categoria": "Aceite 15w40",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -419,7 +419,7 @@
     },
     {
       "nombre": "VALVOLINE 5w20 FULL SINTETICO",
-      "precio_usd_bcv": "$19.36",
+      "precio_usd_bcv": "$19.35",
       "precio_bs": 18400,
       "categoria": "Aceite 5w20",
       "descripcion": "Cuidamos lo que te mueve.",
@@ -467,7 +467,7 @@
     },
     {
       "nombre": "REFRIGERANTE DR CARE ANARANJADO",
-      "precio_usd_bcv": "$16.94",
+      "precio_usd_bcv": "$16.93",
       "precio_bs": 16100,
       "categoria": "Refrigerante",
       "descripcion": "Producto automotriz de alta calidad para mejorar el rendimiento y la durabilidad del vehículo.",
